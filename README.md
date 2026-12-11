@@ -10,7 +10,7 @@ I'm building **Fastaano**, a local commerce platform, and shipping apps under **
 
 | Project | What it is |
 | --- | --- |
-| [awesome-claude-code-skills](https://github.com/muhaiminulhasananas/awesome-claude-code-skills) | 183 ready-to-use Claude Code & AI agent skills. Install all of them with one command: `npx skills add muhaiminulhasananas/awesome-claude-code-skills` |
+| [SkillForge (ACC Skills)](https://github.com/muhaiminulhasananas/acc-skills) | 512 ready-to-use Claude Code & AI agent skills (Awesome Claude Code Skills). Install all of them with one command: `npx skills add muhaiminulhasananas/acc-skills` |
 | [Purity-Tracker](https://github.com/muhaiminulhasananas/Purity-Tracker) | An Android app for building better habits, with an AI counsellor and accountability partner support. |
 
 ## What I work with
